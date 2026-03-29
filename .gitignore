@@ -1,0 +1,91 @@
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# =========================
+# BUNDLER
+# =========================
+/.bundle
+
+# =========================
+# ENV FILES (SECRETS 🚨)
+# =========================
+.env*
+!.env.example
+
+# =========================
+# LOGS & TEMP FILES
+# =========================
+/log/*
+/tmp/*
+!/log/.keep
+!/tmp/.keep
+
+# PID files
+/tmp/pids/*
+!/tmp/pids/
+!/tmp/pids/.keep
+
+# =========================
+# STORAGE (Active Storage)
+# =========================
+/storage/*
+!/storage/.keep
+/tmp/storage/*
+!/tmp/storage/
+!/tmp/storage/.keep
+
+# =========================
+# DATABASES
+# =========================
+db/*.sqlite3
+db/*.sqlite3-journal
+
+# =========================
+# ASSETS
+# =========================
+/public/assets
+/public/packs
+/node_modules
+/yarn-error.log
+yarn-debug.log*
+npm-debug.log*
+
+# =========================
+# CREDENTIALS / KEYS 🚨
+# =========================
+/config/master.key
+/config/credentials/*.key
+/config/*.key
+
+# =========================
+# RUBY / RAILS CACHE
+# =========================
+.byebug_history
+.ruby-version
+.ruby-gemset
+
+# =========================
+# TEST / COVERAGE
+# =========================
+/coverage
+
+# =========================
+# IDE / EDITOR
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =========================
+# WINDOWS SPECIFIC
+# =========================
+*.bat
+*.cmd
+*.ps1
